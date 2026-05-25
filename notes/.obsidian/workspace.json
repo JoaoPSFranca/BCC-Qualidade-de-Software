@@ -11,10 +11,14 @@
             "id": "c7c3da1da7df10c1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Seminário 1 - Família 33mil.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Seminário 1 - Família 33mil"
             }
           }
         ]
@@ -74,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "bddf77b3b689dcc3",
@@ -179,7 +184,7 @@
   "active": "c7c3da1da7df10c1",
   "lastOpenFiles": [
     "Prova1/PDF3 Garantia da Qualidade de Software (SQA) e Verificação, Validação e Teste (VVT).md",
-    "Doc para o Seminário 1.md",
+    "Seminário 1 - Família 33mil.md",
     "Prova1/PDF1 Qualidade de Software - Visão Geral.md",
     "Prova1",
     "Prova1/PDF2 Qualidade de Software - Swebok.md",
